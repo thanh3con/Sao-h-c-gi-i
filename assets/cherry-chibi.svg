@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-labelledby="title desc">
+  <title id="title">Cherry, nhân vật chibi</title>
+  <desc id="desc">Bạn nhỏ tóc đen buộc hai chùm, mặc váy hoa đỏ và cổ áo trắng.</desc>
+  <circle cx="240" cy="240" r="226" fill="#fff0d8"/>
+  <circle cx="74" cy="120" r="13" fill="#ffd27a" opacity=".7"/>
+  <circle cx="398" cy="146" r="9" fill="#ff9b83" opacity=".72"/>
+  <path d="M143 390h194l-18 34H161z" fill="#e7d4b5"/>
+  <path d="M204 365h28v63h-28zM248 365h28v63h-28z" fill="#f2b694"/>
+  <path d="M187 416q20-12 39 0l-2 19h-48q0-12 11-19zm52 0q20-12 39 0l11 19h-48z" fill="#7b5148"/>
+  <path d="M166 274q-30 10-39 59l-17 38q-4 11 6 16 10 4 16-7l28-39 23-42zm148 0q30 10 39 59l17 38q4 11-6 16-10 4-16-7l-28-39-23-42z" fill="#f4bd9e"/>
+  <path d="M184 271q56-29 112 0l48 99q-104 57-208 0z" fill="#f1746e"/>
+  <path d="M207 267l33 29 33-29 25 18-22 38h-72l-22-38z" fill="#fffaf0"/>
+  <path d="M180 331q60 25 120 0l14 39q-74 42-148 0z" fill="#e75f60"/>
+  <g fill="#fff2d7">
+    <circle cx="194" cy="345" r="4"/><circle cx="221" cy="361" r="4"/><circle cx="251" cy="341" r="4"/>
+    <circle cx="282" cy="357" r="4"/><circle cx="173" cy="369" r="4"/><circle cx="240" cy="382" r="4"/>
+    <circle cx="307" cy="373" r="4"/><circle cx="205" cy="389" r="4"/><circle cx="276" cy="388" r="4"/>
+  </g>
+  <ellipse cx="240" cy="177" rx="111" ry="118" fill="#302820"/>
+  <path d="M151 173q-33-30-48 4-9 22 10 44 25-4 46-31zm178 0q33-30 48 4 9 22-10 44-25-4-46-31z" fill="#342b24"/>
+  <path d="M150 178q-29 1-35 29 18 17 42 3m208-32q29 1 35 29-18 17-42 3" fill="#302820"/>
+  <path d="M162 170q-8-72 78-88 79-8 89 73-30-22-47-49-32 36-120 64z" fill="#342b24"/>
+  <ellipse cx="240" cy="193" rx="79" ry="84" fill="#ffd3b6"/>
+  <path d="M163 163q36-66 99-61 48 5 68 48-40 2-64-22-30 28-103 35z" fill="#302820"/>
+  <path d="M194 188q13-12 26 0m39 0q13-12 26 0" fill="none" stroke="#493530" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="207" cy="196" rx="5" ry="7" fill="#302820"/><ellipse cx="273" cy="196" rx="5" ry="7" fill="#302820"/>
+  <circle cx="209" cy="194" r="1.8" fill="#fff"/><circle cx="275" cy="194" r="1.8" fill="#fff"/>
+  <ellipse cx="184" cy="218" rx="13" ry="7" fill="#f49d9a" opacity=".65"/><ellipse cx="296" cy="218" rx="13" ry="7" fill="#f49d9a" opacity=".65"/>
+  <path d="M224 227q16 15 32 0" fill="none" stroke="#ac5d5b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M150 112q17-25 36-8-10 22-33 24 25 7 32 28-30 3-42-16-8-13 7-28z" fill="#f06c6d"/>
+  <circle cx="174" cy="120" r="7" fill="#ffbf69"/>
+  <path d="M119 190q-12 23 5 39m232-39q12 23-5 39" fill="none" stroke="#42352f" stroke-width="6" stroke-linecap="round"/>
+</svg>

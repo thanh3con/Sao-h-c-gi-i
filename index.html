@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f4ec">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Sao Học Giỏi">
+  <meta name="description" content="Hành trình ôn luyện Toán và Tiếng Việt lớp 3 qua các thử thách vui.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./assets/app-icon-192.png">
+  <link rel="icon" href="./assets/app-icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Hành trình Sao Học Giỏi</title>
+  <script defer src="./content.js"></script>
+  <script defer src="./question-bank.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Về bản đồ nhiệm vụ">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span class="brand-copy">
+          <span class="eyebrow">GÓC HỌC TẬP VUI</span>
+          <span class="brand-name">Sao Học Giỏi</span>
+        </span>
+      </a>
+      <div class="topbar-actions">
+        <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="true" aria-label="Tắt âm thanh">
+          <span class="sound-toggle-icon" id="soundToggleIcon" aria-hidden="true">🔊</span>
+          <span class="sound-toggle-label" id="soundToggleLabel">Âm thanh bật</span>
+        </button>
+        <button class="install-button" id="installButton" type="button">
+          <span aria-hidden="true">＋</span> Cài lên iPad
+        </button>
+        <div class="star-counter" aria-label="Số sao đã nhận">
+          <span class="star-glyph" aria-hidden="true">★</span>
+          <strong id="starCount">0</strong>
+          <span>sao</span>
+        </div>
+      </div>
+    </header>
+
+    <main id="appView" class="main-view" tabindex="-1">
+      <div class="loading-card">Đang mở bản đồ nhiệm vụ…</div>
+    </main>
+
+    <footer class="app-footer">
+      <span>Phiên bản minh họa • Tiến độ chỉ lưu trên thiết bị này</span>
+      <span>Học vui mỗi ngày <span aria-hidden="true">✦</span></span>
+    </footer>
+  </div>
+
+  <dialog class="install-dialog" id="installDialog" aria-labelledby="installTitle">
+    <form method="dialog">
+      <button class="dialog-close" aria-label="Đóng hướng dẫn" value="close">×</button>
+      <div class="dialog-star" aria-hidden="true">★</div>
+      <p class="eyebrow">CÀI APP TRÊN IPAD</p>
+      <h2 id="installTitle">Thêm Sao Học Giỏi vào Màn hình chính</h2>
+      <ol>
+        <li>Mở địa chỉ app bằng <strong>Safari</strong>.</li>
+        <li>Chạm nút <strong>Chia sẻ</strong>, chọn <strong>Thêm vào Màn hình chính</strong>.</li>
+        <li>Bật <strong>Mở dưới dạng ứng dụng web</strong>, rồi chạm <strong>Thêm</strong>.</li>
+      </ol>
+      <p class="dialog-note">Cần mở app từ một địa chỉ HTTPS đã được đăng tải.</p>
+      <button class="primary-button dialog-done" value="close">Đã hiểu</button>
+    </form>
+  </dialog>
+</body>
+</html>
